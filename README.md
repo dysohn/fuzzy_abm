@@ -1,19 +1,13 @@
 # Fuzzy ABM
 
-This repository contains public reproducibility materials for the fuzzy agent-based model reported in the manuscript on networked groupthink dynamics.
+Public reproducibility materials for the fuzzy agent-based model manuscript.
 
 ## Contents
 
-- `code/`
-  - `fuzzy_criteria_sim.py`: main simulation script.
-  - `run_robustness_50.py`: supplementary robustness test script.
-  - `prepare_lmm_tables.R`: script used to prepare supplementary mixed-model tables.
-- `data/`
-  - `results_summary.csv`: main simulation summary data used for figure-level summaries and signal-level robustness checks.
-  - `network_descriptive_stats*.csv/md`: network descriptive statistics used in the manuscript.
-- `out/supplementary/robustness/`
-  - Robustness-test output files, including raw results, paired deltas, contrast-versus-default summaries, and qualitative summaries.
-- `out/supplementary/LMM/tables/`
-  - Supplementary mixed-model output tables.
+- `code/fuzzy_criteria_sim.py`: main simulation code.
+- `code/prepare_lmm_tables.R`: analysis code for supplementary mixed-model tables.
+- `code/run_robustness_50.py`: robustness-test code.
+- `data/results_summary.csv`: main simulation summary data used for signal-level checks.
+- `out/supplementary/robustness/`: robustness-test data files used for Table S4.
 
-The full time-series output is not included because it is large and is not needed to reproduce the supplementary robustness tables cited in the manuscript.
+Large full time-series outputs are not included because they are not needed for the reported robustness table.
