@@ -1,0 +1,12 @@
+# OS/editor files
+.DS_Store
+
+# Large raw outputs not included in public repo
+results_timeseries.csv
+out/main/data/results_timeseries.csv
+
+# Local caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
